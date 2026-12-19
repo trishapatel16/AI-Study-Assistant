@@ -2,7 +2,7 @@
 
 A beginner-friendly **Generative AI (GenAI) & NLP Educational Web Application** built using **Python, Streamlit, Pandas, NumPy, Scikit-learn**, and optional **Google Gemini API** integration.
 
-Designed for **IT Diploma** students to understand difficult concepts in simple English, ask academic questions, generate exam-ready study notes, and practice multiple-choice quizzes.
+Designed for **IT btech** students to understand difficult concepts in simple English, ask academic questions, generate exam-ready study notes, and practice multiple-choice quizzes.
 
 ---
 
